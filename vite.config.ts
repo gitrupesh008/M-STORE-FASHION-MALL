@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/M-STORE-FASHION-MALL/',
     plugins: [
       react(),
       tailwindcss(),
