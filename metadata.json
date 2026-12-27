@@ -1,0 +1,6 @@
+{
+  "name": "M Store Fashion Mall",
+  "description": "Digital showcase and interactive four-floor directory for M Store Fashion Mall on Nagiri Street, Srikalahasti, Tirupati featuring Kanchipuram Silks, Womenswear, Menswear, and Kids Festive wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
